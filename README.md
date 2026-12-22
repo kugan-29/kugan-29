@@ -1,7 +1,7 @@
-<div align="Right">
-<img src="profile_hero_v2.svg" alt="Kugan J, Data Analyst" width="100%">
-
-<br/>
+<p align="center">
+  <img src="profile_hero_v2.svg" width="74%" align="middle" alt="Kugan J - Data Analyst" />
+  <img src="kugan_pic.png" width="25%" align="middle" alt="Kugan J" />
+</p>
 
 <div align="center">
 
