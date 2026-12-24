@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" width="100%" alt="Kugan J - Data Analyst and Business Analyst"/></p>
+<p align="center"><img src="profile_banner.svg" width="100%" alt="Kugan J - Data Analyst and Business Analyst"/></p>
 <p align="center">
 <a href="https://kugan-29.github.io/portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-b76e79?style=for-the-badge&labelColor=12051f&color=b76e79&color=b76e79&color=b76e79&color=b76e79&color=b76e79&color=b76e79" alt="PORTFOLIO"/></a>
 <a href="https://www.linkedin.com/in/kugan-j/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-b76e79?style=for-the-badge&labelColor=12051f&color=b76e79&color=b76e79&color=b76e79&color=b76e79&color=b76e79&color=b76e79" alt="LINKEDIN"/></a>
